@@ -14,5 +14,6 @@ Project Dependencies:
 * mpv
 * qt
 
-I will update this article as the project evolves
+I will update this article as the project evolves.
+
 I might also release a docker container for development so "works on my machine" type problems become less likely
